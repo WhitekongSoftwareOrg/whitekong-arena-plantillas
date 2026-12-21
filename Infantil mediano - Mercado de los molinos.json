@@ -1,0 +1,668 @@
+{
+	"format": "whitekong.arena.layout",
+	"name": "Infantil mediano - Mercado de los molinos",
+	"objects": [
+		{
+			"asset": "kaykit_medieval_building_castle_yellow",
+			"kind": "object",
+			"position": [
+				0.0,
+				0.0,
+				-4.88
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.29
+		},
+		{
+			"asset": "kaykit_medieval_building_windmill_yellow",
+			"kind": "object",
+			"position": [
+				-9.18,
+				0.0,
+				-4.95
+			],
+			"rotation": [
+				0.0,
+				0.27563735581699916,
+				0.0,
+				0.9612616959383188
+			],
+			"scale": 1.98
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				-7.35,
+				0.0,
+				-5.27
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.5
+		},
+		{
+			"asset": "kaykit_medieval_building_home_B_yellow",
+			"kind": "object",
+			"position": [
+				-5.04,
+				0.0,
+				-5.26
+			],
+			"rotation": [
+				0.0,
+				0.12186934340514748,
+				0.0,
+				0.992546151641322
+			],
+			"scale": 1.68
+		},
+		{
+			"asset": "kaykit_medieval_building_market_yellow",
+			"kind": "object",
+			"position": [
+				-4.75,
+				0.0,
+				-1.69
+			],
+			"rotation": [
+				0.0,
+				0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.45
+		},
+		{
+			"asset": "kaykit_medieval_barrel",
+			"kind": "object",
+			"position": [
+				-6.32,
+				0.0,
+				-1.73
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "kaykit_medieval_crate_long_A",
+			"kind": "object",
+			"position": [
+				-6.46,
+				0.0,
+				-1.22
+			],
+			"rotation": [
+				0.0,
+				0.15643446504023087,
+				0.0,
+				0.9876883405951378
+			],
+			"scale": 1.85
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				-10.2262,
+				0.0,
+				-1.9
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.843
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				-9.3629,
+				0.0,
+				-2.2007
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.455
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-9.4308,
+				0.0,
+				-1.4538
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5238
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-10.0419,
+				0.0,
+				-1.318
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4171
+		},
+		{
+			"asset": "kaykit_medieval_building_tavern_yellow",
+			"kind": "object",
+			"position": [
+				-9.42,
+				0.0,
+				2.45
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.81
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				-6.22,
+				0.0,
+				3.38
+			],
+			"rotation": [
+				0.0,
+				0.1908089953765448,
+				0.0,
+				0.981627183447664
+			],
+			"scale": 1.76
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				-9.4308,
+				0.0,
+				5.26
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.862
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				-8.5586,
+				0.0,
+				4.9562
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.47
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-8.6272,
+				0.0,
+				5.7108
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5292
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-9.2446,
+				0.0,
+				5.848
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4214
+		},
+		{
+			"asset": "kaykit_medieval_building_home_A_yellow",
+			"kind": "object",
+			"position": [
+				-3.12,
+				0.0,
+				5.42
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.95
+		},
+		{
+			"asset": "kaykit_medieval_wheelbarrow",
+			"kind": "object",
+			"position": [
+				-4.4,
+				0.0,
+				5.24
+			],
+			"rotation": [
+				0.0,
+				-0.29237170472273677,
+				0.0,
+				0.9563047559630354
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "kaykit_medieval_cloud_small",
+			"kind": "object",
+			"position": [
+				-7.0,
+				4.5,
+				-3.6
+			],
+			"rotation": [
+				0.0,
+				-0.24192189559966773,
+				0.0,
+				0.9702957262759964
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "kaykit_medieval_building_windmill_green",
+			"kind": "object",
+			"position": [
+				9.18,
+				0.0,
+				-4.95
+			],
+			"rotation": [
+				0.0,
+				-0.27563735581699916,
+				0.0,
+				0.9612616959383188
+			],
+			"scale": 1.98
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				7.35,
+				0.0,
+				-5.27
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.5
+		},
+		{
+			"asset": "kaykit_medieval_building_home_B_green",
+			"kind": "object",
+			"position": [
+				5.04,
+				0.0,
+				-5.26
+			],
+			"rotation": [
+				0.0,
+				-0.12186934340514748,
+				0.0,
+				0.992546151641322
+			],
+			"scale": 1.68
+		},
+		{
+			"asset": "kaykit_medieval_building_market_green",
+			"kind": "object",
+			"position": [
+				4.75,
+				0.0,
+				-1.69
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.45
+		},
+		{
+			"asset": "kaykit_medieval_barrel",
+			"kind": "object",
+			"position": [
+				6.32,
+				0.0,
+				-1.73
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "kaykit_medieval_crate_long_A",
+			"kind": "object",
+			"position": [
+				6.46,
+				0.0,
+				-1.22
+			],
+			"rotation": [
+				0.0,
+				0.15643446504023087,
+				0.0,
+				0.9876883405951378
+			],
+			"scale": 1.85
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				9.3338,
+				0.0,
+				-1.9
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.843
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				10.1971,
+				0.0,
+				-2.2007
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.455
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				10.1292,
+				0.0,
+				-1.4538
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5238
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				9.5181,
+				0.0,
+				-1.318
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4171
+		},
+		{
+			"asset": "kaykit_medieval_building_tavern_green",
+			"kind": "object",
+			"position": [
+				9.42,
+				0.0,
+				2.45
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.81
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				6.22,
+				0.0,
+				3.38
+			],
+			"rotation": [
+				0.0,
+				-0.1908089953765448,
+				0.0,
+				0.981627183447664
+			],
+			"scale": 1.76
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				8.529200000000001,
+				0.0,
+				5.26
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.862
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				9.4014,
+				0.0,
+				4.9562
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.47
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				9.3328,
+				0.0,
+				5.7108
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5292
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				8.7154,
+				0.0,
+				5.848
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4214
+		},
+		{
+			"asset": "kaykit_medieval_building_home_A_green",
+			"kind": "object",
+			"position": [
+				3.12,
+				0.0,
+				5.42
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.95
+		},
+		{
+			"asset": "kaykit_medieval_wheelbarrow",
+			"kind": "object",
+			"position": [
+				4.4,
+				0.0,
+				5.24
+			],
+			"rotation": [
+				0.0,
+				0.29237170472273677,
+				0.0,
+				0.9563047559630354
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "kaykit_medieval_cloud_small",
+			"kind": "object",
+			"position": [
+				7.0,
+				4.5,
+				-3.6
+			],
+			"rotation": [
+				0.0,
+				0.24192189559966773,
+				0.0,
+				0.9702957262759964
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "kaykit_medieval_building_well_yellow",
+			"kind": "object",
+			"position": [
+				0.0,
+				0.0,
+				1.16
+			],
+			"rotation": [
+				0.0,
+				-0.25881904510252074,
+				0.0,
+				0.9659258262890684
+			],
+			"scale": 1.96
+		},
+		{
+			"asset": "kaykit_medieval_bucket_water",
+			"kind": "object",
+			"position": [
+				1.0,
+				0.0,
+				1.09
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 2.0
+		}
+	],
+	"size": [
+		22.0,
+		13.0
+	],
+	"units": "m",
+	"version": 1.0
+}

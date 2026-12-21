@@ -1,0 +1,798 @@
+{
+	"format": "whitekong.arena.layout",
+	"name": "Mapa de zombies - Dos casas pequeñas",
+	"objects": [
+		{
+			"asset": "test_03_sangre",
+			"kind": "object",
+			"position": [
+				-9.7,
+				0.0,
+				3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				-3.3,
+				0.0,
+				3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-8.292,
+				2.63,
+				3.584
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-4.708,
+				2.63,
+				3.584
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				-9.7,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "repair_door_3",
+			"initially_broken": true,
+			"kind": "object",
+			"position": [
+				-3.3,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-8.292,
+				2.63,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-4.708,
+				2.63,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				-9.7,
+				0.0,
+				-3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				-3.3,
+				0.0,
+				-3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-8.292,
+				2.63,
+				-3.584
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				-4.708,
+				2.63,
+				-3.584
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				-8.1,
+				0.0,
+				4.8
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				-8.1,
+				0.0,
+				-4.8
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				-4.9,
+				0.0,
+				4.8
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_03_sangre",
+			"kind": "object",
+			"position": [
+				-4.9,
+				0.0,
+				-4.8
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "office_Ceilling_Fan",
+			"kind": "object",
+			"position": [
+				-6.5,
+				2.235,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.69
+		},
+		{
+			"asset": "office_Lockers_05",
+			"kind": "object",
+			"position": [
+				-9.15,
+				0.0,
+				3.4
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.94
+		},
+		{
+			"asset": "plaza_sc_destello_policial_rojo",
+			"kind": "object",
+			"position": [
+				-8.6,
+				1.16,
+				3.33
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.1
+		},
+		{
+			"asset": "Barrel",
+			"kind": "object",
+			"position": [
+				-3.98,
+				0.0,
+				-3.54
+			],
+			"rotation": [
+				0.0,
+				0.8038568606172173,
+				0.0,
+				0.5948227867513414
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "seoul_detail_trashBag",
+			"kind": "object",
+			"position": [
+				-4.02,
+				0.0,
+				-2.76
+			],
+			"rotation": [
+				0.0,
+				0.838670567945424,
+				0.0,
+				0.5446390350150271
+			],
+			"scale": 0.92
+		},
+		{
+			"asset": "plaza_sc_destello_policial_rojo",
+			"kind": "object",
+			"position": [
+				-4.52,
+				1.04,
+				-3.08
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.1
+		},
+		{
+			"asset": "test_03_sangre",
+			"kind": "object",
+			"position": [
+				9.7,
+				0.0,
+				-3.2
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				3.3,
+				0.0,
+				-3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				8.292,
+				2.63,
+				-3.584
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				4.708,
+				2.63,
+				-3.584
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				9.7,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "repair_door_3",
+			"initially_broken": true,
+			"kind": "object",
+			"position": [
+				3.3,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				8.292,
+				2.63,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				4.708,
+				2.63,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				9.7,
+				0.0,
+				3.2
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				3.3,
+				0.0,
+				3.2
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				8.292,
+				2.63,
+				3.584
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "cabin_ceiling",
+			"kind": "object",
+			"position": [
+				4.708,
+				2.63,
+				3.584
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.12
+		},
+		{
+			"asset": "test_04_humedad",
+			"kind": "object",
+			"position": [
+				8.1,
+				0.0,
+				-4.8
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				8.1,
+				0.0,
+				4.8
+			],
+			"rotation": [
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_07_ventana",
+			"kind": "object",
+			"position": [
+				4.9,
+				0.0,
+				-4.8
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "test_03_sangre",
+			"kind": "object",
+			"position": [
+				4.9,
+				0.0,
+				4.8
+			],
+			"rotation": [
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "office_Ceilling_Fan",
+			"kind": "object",
+			"position": [
+				6.5,
+				2.235,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.69
+		},
+		{
+			"asset": "office_Slelf",
+			"kind": "object",
+			"position": [
+				9.15,
+				0.0,
+				-3.4
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.94
+		},
+		{
+			"asset": "plaza_sc_destello_policial_rojo",
+			"kind": "object",
+			"position": [
+				8.6,
+				1.16,
+				-3.33
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.1
+		},
+		{
+			"asset": "Barrel",
+			"kind": "object",
+			"position": [
+				3.98,
+				0.0,
+				3.54
+			],
+			"rotation": [
+				0.0,
+				-0.5948227867513413,
+				0.0,
+				0.8038568606172173
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "seoul_detail_trashBag",
+			"kind": "object",
+			"position": [
+				4.02,
+				0.0,
+				2.76
+			],
+			"rotation": [
+				0.0,
+				-0.5446390350150271,
+				0.0,
+				0.838670567945424
+			],
+			"scale": 0.92
+		},
+		{
+			"asset": "plaza_sc_destello_policial_rojo",
+			"kind": "object",
+			"position": [
+				4.52,
+				1.04,
+				3.08
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.1
+		},
+		{
+			"asset": "seoul_vehicle_sedan",
+			"kind": "object",
+			"position": [
+				12.54,
+				0.0,
+				4.1
+			],
+			"rotation": [
+				0.0,
+				-0.0697564737441253,
+				0.0,
+				0.9975640502598242
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "plaza_sc_destello_policial_rojo",
+			"kind": "object",
+			"position": [
+				12.94,
+				0.76,
+				1.5
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.1
+		},
+		{
+			"asset": "Barrel",
+			"kind": "object",
+			"position": [
+				-12.54,
+				0.0,
+				4.1
+			],
+			"rotation": [
+				0.0,
+				-0.3420201433256687,
+				0.0,
+				0.9396926207859084
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "Barrel",
+			"kind": "object",
+			"position": [
+				-11.72,
+				0.0,
+				4.35
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.88
+		},
+		{
+			"asset": "seoul_detail_trashBag",
+			"kind": "object",
+			"position": [
+				-12.78,
+				0.0,
+				3.34
+			],
+			"rotation": [
+				0.0,
+				0.39073112848927377,
+				0.0,
+				0.9205048534524404
+			],
+			"scale": 1.1
+		}
+	],
+	"size": [
+		30.0,
+		16.0
+	],
+	"units": "m",
+	"version": 1.0
+}

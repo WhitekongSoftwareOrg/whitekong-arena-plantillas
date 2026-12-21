@@ -1,0 +1,412 @@
+{
+	"format": "whitekong.arena.layout",
+	"name": "Infantil pequeño - Refugio del bosque",
+	"objects": [
+		{
+			"asset": "kaykit_medieval_building_castle_green",
+			"kind": "object",
+			"position": [
+				0.0,
+				0.0,
+				-3.64
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 1.1
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				-7.2724,
+				0.0,
+				-3.77
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.7859999999999998
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				-6.4357999999999995,
+				0.0,
+				-4.0614
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.41
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-6.5016,
+				0.0,
+				-3.3376
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5076
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-7.0938,
+				0.0,
+				-3.206
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4041999999999999
+		},
+		{
+			"asset": "kaykit_forest_Tree_1_A_Color1",
+			"kind": "object",
+			"position": [
+				-4.23,
+				0.0,
+				-3.64
+			],
+			"rotation": [
+				0.0,
+				-0.20791169081775937,
+				0.0,
+				0.9781476007338056
+			],
+			"scale": 0.78
+		},
+		{
+			"asset": "kaykit_medieval_building_tower_A_green",
+			"kind": "object",
+			"position": [
+				-6.85,
+				0.0,
+				0.18
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.24
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				-6.62,
+				0.0,
+				1.37
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.7
+		},
+		{
+			"asset": "kaykit_medieval_trees_A_small",
+			"kind": "object",
+			"position": [
+				-6.49,
+				0.0,
+				3.58
+			],
+			"rotation": [
+				0.0,
+				-0.17364817766693033,
+				0.0,
+				0.984807753012208
+			],
+			"scale": 1.22
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				-3.42,
+				0.0,
+				-0.64
+			],
+			"rotation": [
+				0.0,
+				-0.1993679344171972,
+				0.0,
+				0.9799247046208296
+			],
+			"scale": 1.56
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_E_Color1",
+			"kind": "object",
+			"position": [
+				-3.13,
+				0.0,
+				-1.72
+			],
+			"rotation": [
+				0.0,
+				0.06104853953485687,
+				0.0,
+				0.9981347984218668
+			],
+			"scale": 0.64
+		},
+		{
+			"asset": "kaykit_medieval_building_home_A_green",
+			"kind": "object",
+			"position": [
+				-2.88,
+				0.0,
+				4.01
+			],
+			"rotation": [
+				0.0,
+				0.9945218953682732,
+				0.0,
+				0.10452846326765346
+			],
+			"scale": 1.53
+		},
+		{
+			"asset": "kaykit_medieval_cloud_small",
+			"kind": "object",
+			"position": [
+				-4.8,
+				4.1,
+				-2.62
+			],
+			"rotation": [
+				0.0,
+				0.0697564737441253,
+				0.0,
+				0.9975640502598242
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_B",
+			"kind": "object",
+			"position": [
+				6.4075999999999995,
+				0.0,
+				-3.77
+			],
+			"rotation": [
+				0.0,
+				0.11320321376790672,
+				0.0,
+				0.9935718556765876
+			],
+			"scale": 1.7859999999999998
+		},
+		{
+			"asset": "kaykit_medieval_tree_single_A",
+			"kind": "object",
+			"position": [
+				7.2442,
+				0.0,
+				-4.0614
+			],
+			"rotation": [
+				0.0,
+				-0.14780941112961063,
+				0.0,
+				0.9890158633619168
+			],
+			"scale": 1.41
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				7.1784,
+				0.0,
+				-3.3376
+			],
+			"rotation": [
+				0.0,
+				0.10452846326765348,
+				0.0,
+				0.9945218953682732
+			],
+			"scale": 0.5076
+		},
+		{
+			"asset": "kaykit_forest_Grass_1_D_Color1",
+			"kind": "object",
+			"position": [
+				6.5862,
+				0.0,
+				-3.206
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.4041999999999999
+		},
+		{
+			"asset": "kaykit_forest_Tree_1_A_Color1",
+			"kind": "object",
+			"position": [
+				4.23,
+				0.0,
+				-3.64
+			],
+			"rotation": [
+				0.0,
+				0.20791169081775937,
+				0.0,
+				0.9781476007338056
+			],
+			"scale": 0.78
+		},
+		{
+			"asset": "kaykit_medieval_building_tower_A_green",
+			"kind": "object",
+			"position": [
+				6.85,
+				0.0,
+				0.18
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.24
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_D_Color1",
+			"kind": "object",
+			"position": [
+				6.62,
+				0.0,
+				1.37
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.7
+		},
+		{
+			"asset": "kaykit_medieval_trees_A_small",
+			"kind": "object",
+			"position": [
+				6.49,
+				0.0,
+				3.58
+			],
+			"rotation": [
+				0.0,
+				0.17364817766693033,
+				0.0,
+				0.984807753012208
+			],
+			"scale": 1.22
+		},
+		{
+			"asset": "kaykit_medieval_fence_wood_straight",
+			"kind": "object",
+			"position": [
+				3.42,
+				0.0,
+				0.64
+			],
+			"rotation": [
+				0.0,
+				0.1993679344171972,
+				0.0,
+				0.9799247046208296
+			],
+			"scale": 1.56
+		},
+		{
+			"asset": "kaykit_forest_Bush_1_E_Color1",
+			"kind": "object",
+			"position": [
+				3.13,
+				0.0,
+				1.72
+			],
+			"rotation": [
+				0.0,
+				0.06104853953485687,
+				0.0,
+				0.9981347984218668
+			],
+			"scale": 0.64
+		},
+		{
+			"asset": "kaykit_medieval_building_home_A_green",
+			"kind": "object",
+			"position": [
+				2.88,
+				0.0,
+				4.01
+			],
+			"rotation": [
+				0.0,
+				0.9945218953682732,
+				0.0,
+				-0.10452846326765355
+			],
+			"scale": 1.53
+		},
+		{
+			"asset": "kaykit_medieval_cloud_small",
+			"kind": "object",
+			"position": [
+				4.8,
+				4.1,
+				-2.62
+			],
+			"rotation": [
+				0.0,
+				0.0697564737441253,
+				0.0,
+				0.9975640502598242
+			],
+			"scale": 1.0
+		}
+	],
+	"size": [
+		16.0,
+		10.0
+	],
+	"units": "m",
+	"version": 1.0
+}

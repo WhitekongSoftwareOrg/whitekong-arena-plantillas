@@ -1,0 +1,412 @@
+{
+	"format": "whitekong.arena.layout",
+	"name": "Plaza cheste",
+	"objects": [
+		{
+			"asset": "full_cheste_Conjunto_Ateneo_Peluqueria",
+			"kind": "object",
+			"position": [
+				-12.05,
+				0.0,
+				-7.67
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.568
+		},
+		{
+			"asset": "full_cheste_Farmacia_Cheste",
+			"kind": "object",
+			"position": [
+				-14.4,
+				0.0,
+				0.91
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.542
+		},
+		{
+			"asset": "full_cheste_Edificio_Asesoria_Cheste",
+			"kind": "object",
+			"position": [
+				-14.3,
+				0.0,
+				8.0
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.55
+		},
+		{
+			"asset": "full_cheste_Edificio_BBVA_Cheste",
+			"kind": "object",
+			"position": [
+				-7.65,
+				0.0,
+				-7.78
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.858
+		},
+		{
+			"asset": "full_cheste_Conjunto_Tres_Edificios_Cheste",
+			"kind": "object",
+			"position": [
+				5.09,
+				0.0,
+				-7.97
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.858
+		},
+		{
+			"asset": "full_cheste_Ayuntamiento_Cheste",
+			"kind": "object",
+			"position": [
+				14.9,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				-0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 0.744
+		},
+		{
+			"asset": "full_cheste_Sindicato_Agricola_Cheste",
+			"kind": "object",
+			"position": [
+				-3.95,
+				0.0,
+				7.99
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 0.945
+		},
+		{
+			"asset": "full_cheste_Cajacheste",
+			"kind": "object",
+			"position": [
+				8.12,
+				0.0,
+				7.99
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 0.945
+		},
+		{
+			"asset": "seoul_detail_recycleBins",
+			"kind": "object",
+			"position": [
+				-11.6,
+				0.0,
+				6.31
+			],
+			"rotation": [
+				0.0,
+				0.7009092642998509,
+				0.0,
+				0.7132504491541816
+			],
+			"scale": 0.75
+		},
+		{
+			"asset": "cheste_Farola_Ornamental_Cheste",
+			"kind": "object",
+			"position": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.89
+		},
+		{
+			"asset": "cheste_Cop",
+			"kind": "object",
+			"position": [
+				-7.4,
+				0.0,
+				-2.2
+			],
+			"rotation": [
+				0.0,
+				0.8241261886220157,
+				0.0,
+				0.5664062369248328
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_NormalCar2",
+			"kind": "object",
+			"position": [
+				-4.47,
+				0.0,
+				2.53
+			],
+			"rotation": [
+				0.0,
+				0.5446390350150271,
+				0.0,
+				0.838670567945424
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_SUV",
+			"kind": "object",
+			"position": [
+				4.42,
+				0.0,
+				-2.48
+			],
+			"rotation": [
+				0.0,
+				0.8386705679454239,
+				0.0,
+				-0.5446390350150271
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Taxi",
+			"kind": "object",
+			"position": [
+				9.12,
+				0.0,
+				2.25
+			],
+			"rotation": [
+				0.0,
+				-0.5591929034707469,
+				0.0,
+				0.8290375725550416
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Metal_Barrier",
+			"kind": "object",
+			"position": [
+				-2.36,
+				0.0,
+				-3.89
+			],
+			"rotation": [
+				0.0,
+				0.3090169943749474,
+				0.0,
+				0.9510565162951536
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Type_2",
+			"kind": "object",
+			"position": [
+				-1.31,
+				0.0,
+				-4.59
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Traffic_Cone",
+			"kind": "object",
+			"position": [
+				-0.49,
+				0.0,
+				-3.98
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.82
+		},
+		{
+			"asset": "cheste_L-Box",
+			"kind": "object",
+			"position": [
+				10.6,
+				0.0,
+				-2.26
+			],
+			"rotation": [
+				0.0,
+				0.16504760586067763,
+				0.0,
+				0.9862856015372314
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Box",
+			"kind": "object",
+			"position": [
+				10.46,
+				0.9,
+				-2.67
+			],
+			"rotation": [
+				0.0,
+				0.16504760586067763,
+				0.0,
+				0.9862856015372314
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Box",
+			"kind": "object",
+			"position": [
+				11.59,
+				0.0,
+				-2.14
+			],
+			"rotation": [
+				0.0,
+				0.16504760586067763,
+				0.0,
+				0.9862856015372314
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Type_3",
+			"kind": "object",
+			"position": [
+				8.85,
+				0.0,
+				-2.3
+			],
+			"rotation": [
+				0.0,
+				-0.29237170472273677,
+				0.0,
+				0.9563047559630354
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Traffic_Cone",
+			"kind": "object",
+			"position": [
+				8.87,
+				0.0,
+				-1.12
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.85
+		},
+		{
+			"asset": "cheste_Metal_Barrier",
+			"kind": "object",
+			"position": [
+				2.36,
+				0.0,
+				3.89
+			],
+			"rotation": [
+				0.0,
+				0.3090169943749474,
+				0.0,
+				0.9510565162951536
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Type_2",
+			"kind": "object",
+			"position": [
+				1.31,
+				0.0,
+				4.59
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.0
+		},
+		{
+			"asset": "cheste_Traffic_Cone",
+			"kind": "object",
+			"position": [
+				0.49,
+				0.0,
+				3.98
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.82
+		}
+	],
+	"size": [
+		30.0,
+		16.0
+	],
+	"units": "m",
+	"version": 1.0
+}
