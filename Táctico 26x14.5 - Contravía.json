@@ -1,0 +1,396 @@
+{
+	"format": "whitekong.arena.layout",
+	"name": "Táctico 26x14.5 - Contravía",
+	"objects": [
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-7.2,
+				0.0,
+				5.75
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.85
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				7.2,
+				0.0,
+				-5.75
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.85
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-9.4,
+				0.0,
+				0.15
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				9.4,
+				0.0,
+				-0.15
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-6.8,
+				0.0,
+				-5.7
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.72
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				6.8,
+				0.0,
+				5.7
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.72
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-8.6,
+				0.0,
+				-2.52
+			],
+			"rotation": [
+				0.0,
+				0.4617486132350339,
+				0.0,
+				0.8870108331782217
+			],
+			"scale": 1.77
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				8.6,
+				0.0,
+				2.52
+			],
+			"rotation": [
+				0.0,
+				0.8870108331782218,
+				0.0,
+				-0.46174861323503374
+			],
+			"scale": 1.77
+		},
+		{
+			"asset": "bastion_crate",
+			"kind": "object",
+			"position": [
+				-9.3,
+				0.0,
+				4.45
+			],
+			"rotation": [
+				0.0,
+				0.13052619222005157,
+				0.0,
+				0.9914448613738104
+			],
+			"scale": 1.25
+		},
+		{
+			"asset": "bastion_crate",
+			"kind": "object",
+			"position": [
+				9.3,
+				0.0,
+				-4.45
+			],
+			"rotation": [
+				0.0,
+				0.9914448613738104,
+				0.0,
+				-0.13052619222005138
+			],
+			"scale": 1.25
+		},
+		{
+			"asset": "neon_bastion",
+			"kind": "object",
+			"position": [
+				-6.8,
+				0.0,
+				2.3
+			],
+			"rotation": [
+				0.0,
+				-0.27563735581699916,
+				0.0,
+				0.9612616959383188
+			],
+			"scale": 1.04
+		},
+		{
+			"asset": "neon_bastion",
+			"kind": "object",
+			"position": [
+				6.8,
+				0.0,
+				-2.3
+			],
+			"rotation": [
+				0.0,
+				0.9612616959383188,
+				0.0,
+				0.27563735581699916
+			],
+			"scale": 1.04
+		},
+		{
+			"asset": "brick_wall",
+			"kind": "object",
+			"position": [
+				-5.7,
+				0.0,
+				-0.85
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.9
+		},
+		{
+			"asset": "brick_wall",
+			"kind": "object",
+			"position": [
+				5.7,
+				0.0,
+				0.85
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.9
+		},
+		{
+			"asset": "neon_bastion",
+			"kind": "object",
+			"position": [
+				-5.3,
+				0.0,
+				-5.0
+			],
+			"rotation": [
+				0.0,
+				0.17364817766693033,
+				0.0,
+				0.984807753012208
+			],
+			"scale": 1.1
+		},
+		{
+			"asset": "neon_bastion",
+			"kind": "object",
+			"position": [
+				5.3,
+				0.0,
+				5.0
+			],
+			"rotation": [
+				0.0,
+				0.984807753012208,
+				0.0,
+				-0.1736481776669303
+			],
+			"scale": 1.1
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-2.35,
+				0.0,
+				3.85
+			],
+			"rotation": [
+				0.0,
+				-0.3090169943749474,
+				0.0,
+				0.9510565162951536
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				2.35,
+				0.0,
+				-3.85
+			],
+			"rotation": [
+				0.0,
+				0.9510565162951536,
+				0.0,
+				0.30901699437494745
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				-1.06,
+				0.0,
+				1.06
+			],
+			"rotation": [
+				0.0,
+				0.3826834323650898,
+				0.0,
+				0.9238795325112868
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "graphite_wall",
+			"kind": "object",
+			"position": [
+				1.06,
+				0.0,
+				-1.06
+			],
+			"rotation": [
+				0.0,
+				0.9238795325112868,
+				0.0,
+				-0.3826834323650897
+			],
+			"scale": 2.0
+		},
+		{
+			"asset": "bastion_crate",
+			"kind": "object",
+			"position": [
+				-3.65,
+				0.0,
+				1.0
+			],
+			"rotation": [
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"scale": 0.86
+		},
+		{
+			"asset": "bastion_crate",
+			"kind": "object",
+			"position": [
+				3.65,
+				0.0,
+				-1.0
+			],
+			"rotation": [
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"scale": 0.86
+		},
+		{
+			"asset": "shield_bastion",
+			"kind": "object",
+			"position": [
+				-1.45,
+				0.0,
+				-5.7
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865475,
+				0.0,
+				0.7071067811865476
+			],
+			"scale": 1.55
+		},
+		{
+			"asset": "shield_bastion",
+			"kind": "object",
+			"position": [
+				1.45,
+				0.0,
+				5.7
+			],
+			"rotation": [
+				0.0,
+				0.7071067811865476,
+				0.0,
+				-0.7071067811865475
+			],
+			"scale": 1.55
+		}
+	],
+	"size": [
+		26.0,
+		14.5
+	],
+	"units": "m",
+	"version": 1.0
+}
